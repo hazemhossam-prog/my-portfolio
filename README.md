@@ -1,4 +1,4 @@
 # Hazem Hossam
-Front-End tudent In HTML, CSS, JS, BOOTSTRAP
+Front-End student In HTML, CSS, JS, BOOTSTRAP
 EXCELLENCE INTERNATIONAL SCHOOL- Dammam, Saudi Arabia
-Email: Eng.hazemhossam@gmail.co.
+Email: Eng.hazemhossam@gmail.com.
